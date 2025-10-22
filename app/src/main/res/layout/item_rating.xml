@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+
+    <com.vkdev.chikenroad2.presentation.element.OwnTextView
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="2st"
+        android:textAllCaps="false"
+        android:textSize="24sp"
+        android:elevation="1dp"
+        app:strokeColor="#5B1914"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:gravity="center"
+
+        app:shadowColor="#40000000"
+        app:shadowDx="0dp"
+        android:layout_alignParentStart="true"
+        android:fontFamily="@font/grandstander"
+        app:shadowDy="4dp"
+        app:shadowEnabled="true"
+        app:shadowRadius="4dp"
+        android:id="@+id/tv_place"
+        android:paddingVertical="2dp"
+        android:includeFontPadding="false"
+        app:strokeWidth="5dp"
+        app:textSolidColor="#FFFFFF"
+        app:useGradient="false" />
+
+
+    <com.vkdev.chikenroad2.presentation.element.OwnTextView
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="00:32"
+        android:layout_alignParentEnd="true"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:gravity="center"
+        android:id="@+id/tv_time"
+        android:textAllCaps="false"
+        android:textSize="24sp"
+        android:elevation="1dp"
+        app:strokeColor="#5B1914"
+        app:shadowColor="#40000000"
+        app:shadowDx="0dp"
+        android:fontFamily="@font/grandstander"
+        app:shadowDy="4dp"
+        app:shadowEnabled="true"
+        app:shadowRadius="4dp"
+        android:paddingVertical="2dp"
+        android:includeFontPadding="false"
+        app:strokeWidth="5dp"
+        app:textSolidColor="#FFFFFF"
+        app:useGradient="false" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

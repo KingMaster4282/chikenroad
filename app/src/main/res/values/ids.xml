@@ -1,0 +1,4 @@
+<resources>
+    <item name="tag_flip_animating" type="id" />
+    <item name="tag_camera_distance_set" type="id" />
+</resources>

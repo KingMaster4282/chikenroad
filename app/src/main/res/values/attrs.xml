@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="MiniImageSwitch">
+        <attr name="mis_trackSrc" format="reference"/>
+        <attr name="mis_thumbSrc" format="reference"/>
+        <attr name="mis_checked"  format="boolean"/>
+    </declare-styleable>
+
+    <declare-styleable name="GradientStrokeTextView">
+        <attr name="strokeColor" format="color"/>
+        <attr name="strokeWidth" format="dimension"/>
+        <attr name="useGradient" format="boolean"/>
+        <attr name="textSolidColor" format="color"/>
+        <attr name="gradientStartColor" format="color"/>
+        <attr name="gradientCenterColor" format="color"/>
+        <attr name="gradientEndColor" format="color"/>
+        <attr name="gradientOrientation">
+            <enum name="vertical" value="0"/>
+            <enum name="horizontal" value="1"/>
+            <enum name="diagonal" value="2"/>
+        </attr>
+        <attr name="shadowEnabled" format="boolean"/>
+        <attr name="shadowColor" format="color"/>
+        <attr name="shadowRadius" format="dimension"/>
+        <attr name="shadowDx" format="dimension"/>
+        <attr name="shadowDy" format="dimension"/>
+    </declare-styleable>
+</resources>

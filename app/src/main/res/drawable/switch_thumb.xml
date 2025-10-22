@@ -1,0 +1,21 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="true">
+        <inset
+            android:insetTop="8dp"
+            android:insetBottom="8dp">
+            <bitmap
+                android:src="@drawable/switch_on"
+                android:gravity="fill"/>
+        </inset>
+    </item>
+
+    <item>
+        <inset
+            android:insetTop="10dp"
+            android:insetBottom="10dp">
+            <bitmap
+                android:src="@drawable/switch_off"
+                android:gravity="fill"/>
+        </inset>
+    </item>
+</selector>

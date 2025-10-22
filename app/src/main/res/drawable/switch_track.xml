@@ -1,0 +1,21 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="true">
+        <layer-list>
+            <item>
+                <bitmap
+                    android:src="@drawable/switch_bg"
+                    android:gravity="fill" />
+            </item>
+        </layer-list>
+    </item>
+
+    <item>
+        <layer-list>
+            <item>
+                <bitmap
+                    android:src="@drawable/switch_bg"
+                    android:gravity="fill" />
+            </item>
+        </layer-list>
+    </item>
+</selector>

@@ -1,0 +1,26 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:id="@android:id/background"
+        android:drawable="@drawable/progress_bg"/>
+
+    <item android:id="@android:id/progress"
+        android:left="6dp" android:top="6dp"
+        android:right="6dp" android:bottom="6dp">
+        <scale
+            android:useLevel="true"
+            android:gravity="left"
+            android:scaleWidth="100%">
+            <layer-list>
+                <item>
+                    <shape>
+                        <corners android:radius="2dp"/>
+                        <gradient
+                            android:startColor="#5EFF00"
+                            android:endColor="#188A00"
+                            android:angle="0"/>
+                    </shape>
+                </item>
+            </layer-list>
+        </scale>
+    </item>
+</layer-list>

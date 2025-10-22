@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root"
+    android:layout_margin="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_centerInParent="true"
+        android:layout_marginHorizontal="24dp"
+        android:id="@+id/dialog"
+        android:layout_height="478dp">
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="398dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:src="@drawable/dialog_bg"/>
+
+        <androidx.constraintlayout.widget.Guideline
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:id="@+id/guide_head"
+            app:layout_constraintGuide_percent=".06"/>
+
+        <com.vkdev.chikenroad2.presentation.element.OwnTextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/guide_head"
+            android:text="@string/gameOver"
+            android:gravity="center"
+            android:textAllCaps="false"
+            android:textSize="40sp"
+            android:elevation="1dp"
+            android:layout_centerInParent="true"
+            app:strokeColor="#5B1914"
+            app:shadowColor="#40000000"
+            app:shadowDx="0dp"
+            android:fontFamily="@font/grandstander"
+            app:shadowDy="4dp"
+            app:shadowEnabled="true"
+            app:shadowRadius="4dp"
+            android:paddingVertical="2dp"
+            android:includeFontPadding="false"
+            app:strokeWidth="5dp"
+            app:textSolidColor="#FFFFFF"
+            app:useGradient="false" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:id="@+id/guide_chicken"
+            app:layout_constraintGuide_percent=".25"/>
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="116dp"
+            android:src="@drawable/game_over_chicken"
+            android:id="@+id/iv_chicken"
+            app:layout_constraintTop_toBottomOf="@id/guide_chicken"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <com.vkdev.chikenroad2.presentation.element.OwnTextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toStartOf="parent"
+            android:gravity="center"
+            android:id="@+id/tv_time"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/iv_chicken"
+            android:text="@string/tryAgain"
+            android:textSize="24sp"
+            android:elevation="1dp"
+            android:layout_centerInParent="true"
+            app:strokeColor="#5B1914"
+            app:shadowColor="#40000000"
+            app:shadowDx="0dp"
+            android:fontFamily="@font/grandstander"
+            app:shadowDy="4dp"
+            app:shadowEnabled="true"
+            app:shadowRadius="4dp"
+            android:paddingVertical="2dp"
+            android:includeFontPadding="false"
+            app:strokeWidth="5dp"
+            app:textSolidColor="#FFFFFF"
+            app:useGradient="false" />
+
+        <ImageView
+            android:layout_width="63dp"
+            android:layout_height="63dp"
+            app:layout_constraintStart_toStartOf="parent"
+            android:layout_marginTop="10dp"
+            app:layout_constraintEnd_toStartOf="@id/iv_again"
+            app:layout_constraintTop_toBottomOf="@id/tv_time"
+            app:layout_constraintHorizontal_chainStyle="spread"
+            android:id="@+id/iv_home"
+            android:src="@drawable/home_btn"/>
+
+        <ImageView
+            android:layout_width="63dp"
+            android:layout_height="63dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="10dp"
+            app:layout_constraintStart_toEndOf="@id/iv_home"
+            app:layout_constraintTop_toBottomOf="@id/tv_time"
+            android:id="@+id/iv_again"
+            android:src="@drawable/again_btn"/>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            android:layout_marginTop="358dp">
+
+
+            <com.vkdev.chikenroad2.presentation.element.OwnTextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/next"
+                android:textAllCaps="true"
+                android:textSize="40sp"
+                android:elevation="1dp"
+                android:layout_centerInParent="true"
+                android:gravity="center"
+                app:strokeColor="#1C1C1C"
+                app:shadowColor="#40000000"
+                app:shadowDx="0dp"
+                android:fontFamily="@font/grandstander"
+                app:shadowDy="4dp"
+                app:shadowEnabled="true"
+                app:shadowRadius="4dp"
+                android:includeFontPadding="false"
+                app:strokeWidth="5dp"
+                app:textSolidColor="#979797"
+                app:useGradient="false" />
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/btn_disable" />
+
+        </RelativeLayout>
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+</RelativeLayout>
